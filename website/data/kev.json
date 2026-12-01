@@ -1,13 +1,33 @@
 {
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.11.27",
- "generated": "2026-11-30T00:23:05Z",
- "total": 1808,
+ "catalog_version": "2026.11.30",
+ "generated": "2026-12-01T08:34:28Z",
+ "total": 1810,
  "added_7d": 18,
- "added_30d": 42,
+ "added_30d": 44,
  "ransomware_total": 362,
  "latest": [
+  {
+   "cve": "CVE-2026-61500",
+   "vendor": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerabil…",
+   "added": "2026-11-30",
+   "due": "2026-12-03",
+   "ransomware": false,
+   "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator sessio…"
+  },
+  {
+   "cve": "CVE-2026-125160",
+   "vendor": "TYPO3",
+   "product": "TYPO3 CMS",
+   "name": "TYPO3 CMS Information Disclosure Vulnerability",
+   "added": "2026-11-30",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting…"
+  },
   {
    "cve": "CVE-2026-136716",
    "vendor": "Drupal",
@@ -387,26 +407,6 @@
    "due": "2026-11-12",
    "ransomware": false,
    "summary": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution."
-  },
-  {
-   "cve": "CVE-2026-102895",
-   "vendor": "GPUStack",
-   "product": "GPUStack",
-   "name": "GPUStack Improper Authentication Vulnerability",
-   "added": "2026-11-09",
-   "due": "2026-11-12",
-   "ransomware": false,
-   "summary": "GPUStack contains an improper authentication vulnerability which could allow unauthenticated administrative access, including user and model changes, persistent administrator API-key creation, disclosure of worker and cloud-provider secrets, and code execution through POST /v2/i…"
-  },
-  {
-   "cve": "CVE-2026-19868",
-   "vendor": "SonicWall",
-   "product": "SonicOS SSLVPN",
-   "name": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-   "added": "2026-11-06",
-   "due": "2026-11-20",
-   "ransomware": false,
-   "summary": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor au…"
   }
  ],
  "ransomware_latest": [
