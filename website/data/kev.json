@@ -1,13 +1,23 @@
 {
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.11.30",
- "generated": "2026-12-03T07:55:12Z",
- "total": 1810,
- "added_7d": 5,
- "added_30d": 44,
+ "catalog_version": "2026.12.03",
+ "generated": "2026-12-03T19:33:17Z",
+ "total": 1811,
+ "added_7d": 6,
+ "added_30d": 45,
  "ransomware_total": 362,
  "latest": [
+  {
+   "cve": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "added": "2026-12-03",
+   "due": "2026-12-17",
+   "ransomware": false,
+   "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure."
+  },
   {
    "cve": "CVE-2026-61500",
    "vendor": "Rejetto",
@@ -397,16 +407,6 @@
    "due": "2026-11-12",
    "ransomware": false,
    "summary": "OpenBSD OpenSSH on Linux contains an unexpected status code or return value vulnerability that could allow for authentication bypass."
-  },
-  {
-   "cve": "CVE-2026-116779",
-   "vendor": "SignalWire",
-   "product": "FreeSwitch",
-   "name": "SignalWire FreeSwitch Code Injection Vulnerability",
-   "added": "2026-11-09",
-   "due": "2026-11-12",
-   "ransomware": false,
-   "summary": "SignalWire FreeSwitch contains a code injection vulnerability that permits configuration and credential disclosure, arbitrary call control, and command execution."
   }
  ],
  "ransomware_latest": [
