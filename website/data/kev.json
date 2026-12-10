@@ -1,13 +1,53 @@
 {
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.12.09",
- "generated": "2026-12-10T07:40:19Z",
- "total": 1821,
- "added_7d": 11,
- "added_30d": 48,
- "ransomware_total": 363,
+ "catalog_version": "2026.12.10",
+ "generated": "2026-12-10T23:12:44Z",
+ "total": 1825,
+ "added_7d": 15,
+ "added_30d": 52,
+ "ransomware_total": 364,
  "latest": [
+  {
+   "cve": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests."
+  },
+  {
+   "cve": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attac…"
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentic…"
+  },
+  {
+   "cve": "CVE-2026-0342",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-24",
+   "ransomware": false,
+   "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services."
+  },
   {
    "cve": "CVE-2026-52910",
    "vendor": "Linux",
@@ -55,7 +95,7 @@
    "name": "Microsoft .NET Framework Code Injection Vulnerability",
    "added": "2026-12-09",
    "due": "2026-12-12",
-   "ransomware": false,
+   "ransomware": true,
    "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application."
   },
   {
@@ -367,49 +407,19 @@
    "due": "2026-11-21",
    "ransomware": false,
    "summary": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended contr…"
-  },
-  {
-   "cve": "CVE-2026-90436",
-   "vendor": "Apache",
-   "product": "Axis",
-   "name": "Apache Axis Unsafe Reflection Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-11-21",
-   "ransomware": false,
-   "summary": "Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the a…"
-  },
-  {
-   "cve": "CVE-2026-40217",
-   "vendor": "BerriAI",
-   "product": "LiteLLM",
-   "name": "BerriAI LiteLLM Unprotected Alternate Channel Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-12-02",
-   "ransomware": false,
-   "summary": "BerriAI LiteLLM contains an unprotected alternate channel vulnerability that could allow remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI."
-  },
-  {
-   "cve": "CVE-2024-10441",
-   "vendor": "Synology",
-   "product": "DiskStation Manager (DSM)",
-   "name": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-11-21",
-   "ransomware": true,
-   "summary": "Synology DSM contains an improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) that could allow a remote attacker to execute arbitrary code via unspecified vectors."
-  },
-  {
-   "cve": "CVE-2026-115731",
-   "vendor": "Perforce",
-   "product": "Puppet Enterprise",
-   "name": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-11-17",
-   "due": "2026-12-01",
-   "ransomware": false,
-   "summary": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing…"
   }
  ],
  "ransomware_latest": [
+  {
+   "cve": "CVE-2026-142748",
+   "vendor": "Microsoft",
+   "product": ".NET Framework",
+   "name": "Microsoft .NET Framework Code Injection Vulnerability",
+   "added": "2026-12-09",
+   "due": "2026-12-12",
+   "ransomware": true,
+   "summary": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application."
+  },
   {
    "cve": "CVE-2024-10441",
    "vendor": "Synology",
@@ -599,16 +609,6 @@
    "due": "2026-05-06",
    "ransomware": true,
    "summary": "Microsoft Defender contains an insufficient granularity of access control vulnerability that could allow an authorized attacker to escalate privileges locally."
-  },
-  {
-   "cve": "CVE-2024-27199",
-   "vendor": "JetBrains",
-   "product": "TeamCity",
-   "name": "JetBrains TeamCity Relative Path Traversal Vulnerability",
-   "added": "2026-04-20",
-   "due": "2026-05-04",
-   "ransomware": true,
-   "summary": "JetBrains TeamCity contains a relative path traversal vulnerability that could allow limited admin actions to be performed."
   }
  ]
 }
