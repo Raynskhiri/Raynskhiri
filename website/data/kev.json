@@ -1,13 +1,23 @@
 {
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.12.10",
- "generated": "2026-12-11T09:16:11Z",
- "total": 1825,
- "added_7d": 14,
- "added_30d": 46,
+ "catalog_version": "2026.12.11",
+ "generated": "2026-12-11T23:46:32Z",
+ "total": 1826,
+ "added_7d": 15,
+ "added_30d": 47,
  "ransomware_total": 364,
  "latest": [
+  {
+   "cve": "CVE-2026-140097",
+   "vendor": "Vite",
+   "product": "Vite",
+   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "added": "2026-12-11",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution."
+  },
   {
    "cve": "CVE-2026-147577",
    "vendor": "Fortinet",
@@ -397,16 +407,6 @@
    "due": "2026-11-23",
    "ransomware": false,
    "summary": "SAP NetWeaver Enterprise Portal contains an improper neutralization of special elements in data query logic vulnerability that allows an unauthenticated attacker to disclose or modify server information via injected JNDI environment properties or a URL used during JNDI lookup op…"
-  },
-  {
-   "cve": "CVE-2026-90817",
-   "vendor": "Vanderbilt University",
-   "product": "Research Electronic Data Capture (REDCap)",
-   "name": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
-   "added": "2026-11-18",
-   "due": "2026-11-21",
-   "ransomware": false,
-   "summary": "Vanderbilt University Research Electronic Data Capture (REDCap) contains a code injection vulnerability which could allow an unauthenticated attacker to execute arbitrary code on the server. An attacker could exploit this via crafted HTTP requests that access an unintended contr…"
   }
  ],
  "ransomware_latest": [
