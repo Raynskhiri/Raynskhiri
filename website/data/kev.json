@@ -1,13 +1,233 @@
 {
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.12.15",
- "generated": "2026-12-16T02:29:24Z",
- "total": 1828,
- "added_7d": 13,
- "added_30d": 47,
+ "catalog_version": "2026.12.16",
+ "generated": "2026-12-17T00:12:55Z",
+ "total": 1850,
+ "added_7d": 29,
+ "added_30d": 69,
  "ransomware_total": 366,
  "latest": [
+  {
+   "cve": "CVE-2026-86934",
+   "vendor": "Claris",
+   "product": "FileMaker Server",
+   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface."
+  },
+  {
+   "cve": "CVE-2026-58073",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials."
+  },
+  {
+   "cve": "CVE-2026-58072",
+   "vendor": "Veeam",
+   "product": "Service Provider Console",
+   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution."
+  },
+  {
+   "cve": "CVE-2026-41225",
+   "vendor": "F5",
+   "product": "BIG-IP",
+   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands."
+  },
+  {
+   "cve": "CVE-2026-145705",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests."
+  },
+  {
+   "cve": "CVE-2026-142383",
+   "vendor": "Fortinet",
+   "product": "FortiWeb",
+   "name": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator."
+  },
+  {
+   "cve": "CVE-2026-131524",
+   "vendor": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software…",
+   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Sof…",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device."
+  },
+  {
+   "cve": "CVE-2026-120017",
+   "vendor": "SAP",
+   "product": "NetWeaver AS ABAP and ABAP Platform",
+   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful…"
+  },
+  {
+   "cve": "CVE-2025-54249",
+   "vendor": "Adobe",
+   "product": "Experience Manager",
+   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access"
+  },
+  {
+   "cve": "CVE-2025-46337",
+   "vendor": "ADOdb",
+   "product": "ADOdb",
+   "name": "ADOdb SQL Injection Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method."
+  },
+  {
+   "cve": "CVE-2025-4576",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser."
+  },
+  {
+   "cve": "CVE-2025-4388",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser."
+  },
+  {
+   "cve": "CVE-2025-4123",
+   "vendor": "Grafana",
+   "product": "Grafana",
+   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafan…"
+  },
+  {
+   "cve": "CVE-2025-29927",
+   "vendor": "Vercel",
+   "product": "Next.js",
+   "name": "Vercel Next.js Improper Authorization Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources."
+  },
+  {
+   "cve": "CVE-2024-38474",
+   "vendor": "Apache",
+   "product": "HTTP Server",
+   "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intende…"
+  },
+  {
+   "cve": "CVE-2024-37152",
+   "vendor": "Argo Project",
+   "product": "Argo CD",
+   "name": "Argo Project Argo CD Improper Authentication Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting."
+  },
+  {
+   "cve": "CVE-2024-3157",
+   "vendor": "Google",
+   "product": "Chromium",
+   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers…"
+  },
+  {
+   "cve": "CVE-2024-25608",
+   "vendor": "Liferay",
+   "product": "Portal and DXP",
+   "name": "Liferay Portal and DXP Open Redirect Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-30",
+   "ransomware": false,
+   "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL."
+  },
+  {
+   "cve": "CVE-2023-45648",
+   "vendor": "Apache",
+   "product": "Tomcat",
+   "name": "Apache Tomcat Improper Input Validation Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially en…"
+  },
+  {
+   "cve": "CVE-2022-32793",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory."
+  },
+  {
+   "cve": "CVE-2022-26771",
+   "vendor": "Apple",
+   "product": "Multiple Products",
+   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator."
+  },
+  {
+   "cve": "CVE-2022-0342",
+   "vendor": "Zyxel",
+   "product": "Multiple Firewalls",
+   "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+   "added": "2026-12-16",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication…"
+  },
   {
    "cve": "CVE-2026-142119",
    "vendor": "ONLYOFFICE",
@@ -187,226 +407,6 @@
    "due": "2026-12-17",
    "ransomware": false,
    "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure."
-  },
-  {
-   "cve": "CVE-2026-61500",
-   "vendor": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerabil…",
-   "added": "2026-11-30",
-   "due": "2026-12-03",
-   "ransomware": false,
-   "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator sessio…"
-  },
-  {
-   "cve": "CVE-2026-125160",
-   "vendor": "TYPO3",
-   "product": "TYPO3 CMS",
-   "name": "TYPO3 CMS Information Disclosure Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-14",
-   "ransomware": false,
-   "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting…"
-  },
-  {
-   "cve": "CVE-2026-136716",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-   "added": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states."
-  },
-  {
-   "cve": "CVE-2026-129243",
-   "vendor": "OSGeo",
-   "product": "GeoServer",
-   "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-   "added": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chaine…"
-  },
-  {
-   "cve": "CVE-2026-120705",
-   "vendor": "OSGeo",
-   "product": "GeoServer",
-   "name": "OSGeo GeoServer XML Injection Vulnerability",
-   "added": "2026-11-27",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFea…"
-  },
-  {
-   "cve": "CVE-2026-133469",
-   "vendor": "Vates",
-   "product": "Xen Orchestra",
-   "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "summary": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty…"
-  },
-  {
-   "cve": "CVE-2026-133324",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Not Failing Securely Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "summary": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions."
-  },
-  {
-   "cve": "CVE-2026-133323",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "summary": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands."
-  },
-  {
-   "cve": "CVE-2026-133311",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Weak Authentication Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-12-09",
-   "ransomware": false,
-   "summary": "Mitel MiCollab contains a weak authentication vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to access sensitive information using a specific system-generated random identifier or pre-staged content."
-  },
-  {
-   "cve": "CVE-2026-133303",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab XML Injection Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "summary": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content."
-  },
-  {
-   "cve": "CVE-2026-133275",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "summary": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files."
-  },
-  {
-   "cve": "CVE-2026-103406",
-   "vendor": "Hewlett Packard Enterprise (HPE)",
-   "product": "Juniper Session Smart Conductor and Session Smart Router",
-   "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injectio…",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "summary": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID."
-  },
-  {
-   "cve": "CVE-2025-41450",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-12-09",
-   "ransomware": false,
-   "summary": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names."
-  },
-  {
-   "cve": "CVE-2023-25915",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "summary": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system."
-  },
-  {
-   "cve": "CVE-2023-25914",
-   "vendor": "Danfoss",
-   "product": "AK-SM 800A Series",
-   "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-   "added": "2026-11-25",
-   "due": "2026-11-28",
-   "ransomware": false,
-   "summary": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface."
-  },
-  {
-   "cve": "CVE-2026-132224",
-   "vendor": "Optimizely",
-   "product": "Web Experimentation",
-   "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-   "added": "2026-11-24",
-   "due": "2026-11-27",
-   "ransomware": false,
-   "summary": "Optimizely Web Experimentation contains an external control of critical state data vulnerability in its account signup flow that could allow an attacker to impersonate existing customer users and modify Project JavaScript. Successful exploitation can result in attacker-controlle…"
-  },
-  {
-   "cve": "CVE-2026-132165",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Remote Code Execution Vulnerability",
-   "added": "2026-11-24",
-   "due": "2026-11-27",
-   "ransomware": false,
-   "summary": "Drupal Core contains a not failing securely vulnerability that could allow an unauthenticated attacker to take over an existing site or execute arbitrary code via the Drupal installer. Under specific conditions, the attacker can use install.php to attempt to reinstall Drupal on…"
-  },
-  {
-   "cve": "CVE-2026-131914",
-   "vendor": "Idunno",
-   "product": "AntiCsrf",
-   "name": "Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-11-24",
-   "due": "2026-11-27",
-   "ransomware": false,
-   "summary": "Idunno AntiCsrf contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via object injection. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to disconti…"
-  },
-  {
-   "cve": "CVE-2026-134624",
-   "vendor": "N-able",
-   "product": "MailAssure",
-   "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-   "added": "2026-11-23",
-   "due": "2026-11-26",
-   "ransomware": false,
-   "summary": "N-able MailAssure (SpamExperts) contains a server-side request forgery vulnerability in the LDAP synchronization connection check that allows an authenticated API user to connect to arbitrary internal hosts and ports, determine which are reachable, and send crafted data to inter…"
-  },
-  {
-   "cve": "CVE-2026-133968",
-   "vendor": "Project MONAI",
-   "product": "MONAI Label",
-   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "added": "2026-11-23",
-   "due": "2026-11-26",
-   "ransomware": false,
-   "summary": "Project MONAI MONAI Label contains a path traversal vulnerability that allows an unauthenticated remote attacker to write arbitrary files outside the intended datastore directory, potentially resulting in remote code execution."
-  },
-  {
-   "cve": "CVE-2026-76466",
-   "vendor": "Cisco",
-   "product": "Expressway Series",
-   "name": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "summary": "Cisco Expressway Series contains a use of hard-coded credentials vulnerability that allows an unauthenticated, remote attacker with persistent cookies and network access to execute commands as root on a clustered device via the database service."
-  },
-  {
-   "cve": "CVE-2026-129448",
-   "vendor": "Apache",
-   "product": "Roller",
-   "name": "Apache Roller Deserialization of Untrusted Data Vulnerability",
-   "added": "2026-11-20",
-   "due": "2026-11-23",
-   "ransomware": false,
-   "summary": "Apache Roller contains a deserialization of untrusted data vulnerability that allows an unauthenticated remote attacker to execute arbitrary code via the XML-RPC endpoint, which accepts and deserializes vendor extension types before authentication. This CVE covers the same under…"
   }
  ],
  "ransomware_latest": [
