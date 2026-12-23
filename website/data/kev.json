@@ -1,13 +1,53 @@
 {
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.12.22",
- "generated": "2026-12-23T14:06:11Z",
- "total": 1863,
- "added_7d": 37,
- "added_30d": 73,
+ "catalog_version": "2026.12.23",
+ "generated": "2026-12-23T23:05:05Z",
+ "total": 1867,
+ "added_7d": 41,
+ "added_30d": 77,
  "ransomware_total": 366,
  "latest": [
+  {
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network."
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application."
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints."
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request."
+  },
   {
    "cve": "CVE-2026-145459",
    "vendor": "Apple",
@@ -367,46 +407,6 @@
    "due": "2026-12-19",
    "ransomware": false,
    "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator."
-  },
-  {
-   "cve": "CVE-2022-0342",
-   "vendor": "Zyxel",
-   "product": "Multiple Firewalls",
-   "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication…"
-  },
-  {
-   "cve": "CVE-2026-142119",
-   "vendor": "ONLYOFFICE",
-   "product": "Workspace",
-   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
-   "ransomware": false,
-   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrar…"
-  },
-  {
-   "cve": "CVE-2026-123903",
-   "vendor": "Broadcom",
-   "product": "VMware vCenter Server",
-   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-   "added": "2026-12-15",
-   "due": "2026-12-18",
-   "ransomware": false,
-   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations…"
-  },
-  {
-   "cve": "CVE-2026-140097",
-   "vendor": "Vite",
-   "product": "Vite",
-   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-   "added": "2026-12-11",
-   "due": "2026-12-14",
-   "ransomware": false,
-   "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution."
   }
  ],
  "ransomware_latest": [
