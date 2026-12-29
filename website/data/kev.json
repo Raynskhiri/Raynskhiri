@@ -1,13 +1,43 @@
 {
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.12.23",
- "generated": "2026-12-28T17:00:07Z",
- "total": 1867,
- "added_7d": 6,
- "added_30d": 59,
+ "catalog_version": "2026.12.28",
+ "generated": "2026-12-29T01:57:40Z",
+ "total": 1870,
+ "added_7d": 9,
+ "added_30d": 62,
  "ransomware_total": 366,
  "latest": [
+  {
+   "cve": "CVE-2026-155261",
+   "vendor": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any…"
+  },
+  {
+   "cve": "CVE-2026-152654",
+   "vendor": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relev…"
+  },
+  {
+   "cve": "CVE-2026-139968",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Code Injection Vulnerability",
+   "added": "2026-12-28",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code."
+  },
   {
    "cve": "CVE-2026-156442",
    "vendor": "Quantum",
@@ -377,36 +407,6 @@
    "due": "2026-12-30",
    "ransomware": false,
    "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL."
-  },
-  {
-   "cve": "CVE-2023-45648",
-   "vendor": "Apache",
-   "product": "Tomcat",
-   "name": "Apache Tomcat Improper Input Validation Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially en…"
-  },
-  {
-   "cve": "CVE-2022-32793",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory."
-  },
-  {
-   "cve": "CVE-2022-26771",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator."
   }
  ],
  "ransomware_latest": [
