@@ -1,13 +1,93 @@
 {
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
- "catalog_version": "2026.12.29",
- "generated": "2026-12-30T14:34:09Z",
- "total": 1874,
- "added_7d": 11,
- "added_30d": 66,
+ "catalog_version": "2026.12.30",
+ "generated": "2026-12-30T23:40:49Z",
+ "total": 1882,
+ "added_7d": 19,
+ "added_30d": 74,
  "ransomware_total": 366,
  "latest": [
+  {
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "summary": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality."
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "summary": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges."
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "summary": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account."
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "summary": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings."
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter."
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "summary": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This v…"
+  },
+  {
+   "cve": "CVE-2026-107105",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitra…"
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "summary": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can…"
+  },
   {
    "cve": "CVE-2026-52728",
    "vendor": "pluginsGLPI",
@@ -327,86 +407,6 @@
    "due": "2026-12-19",
    "ransomware": false,
    "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator."
-  },
-  {
-   "cve": "CVE-2026-131524",
-   "vendor": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software…",
-   "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Sof…",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device."
-  },
-  {
-   "cve": "CVE-2026-120017",
-   "vendor": "SAP",
-   "product": "NetWeaver AS ABAP and ABAP Platform",
-   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful…"
-  },
-  {
-   "cve": "CVE-2025-54249",
-   "vendor": "Adobe",
-   "product": "Experience Manager",
-   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false,
-   "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access"
-  },
-  {
-   "cve": "CVE-2025-46337",
-   "vendor": "ADOdb",
-   "product": "ADOdb",
-   "name": "ADOdb SQL Injection Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method."
-  },
-  {
-   "cve": "CVE-2025-4576",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser."
-  },
-  {
-   "cve": "CVE-2025-4388",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser."
-  },
-  {
-   "cve": "CVE-2025-4123",
-   "vendor": "Grafana",
-   "product": "Grafana",
-   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false,
-   "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafan…"
-  },
-  {
-   "cve": "CVE-2025-29927",
-   "vendor": "Vercel",
-   "product": "Next.js",
-   "name": "Vercel Next.js Improper Authorization Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources."
   }
  ],
  "ransomware_latest": [
