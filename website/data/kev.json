@@ -2,10 +2,10 @@
  "source": "CISA Known Exploited Vulnerabilities catalog",
  "source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
  "catalog_version": "2026.12.30",
- "generated": "2026-12-30T23:40:49Z",
+ "generated": "2026-12-31T14:45:25Z",
  "total": 1882,
- "added_7d": 19,
- "added_30d": 74,
+ "added_7d": 15,
+ "added_30d": 72,
  "ransomware_total": 366,
  "latest": [
   {
